@@ -1,0 +1,15 @@
+[project]
+name = "openbuilding"
+version = "0.1.0"
+description = "Local-first building engineering passports and maintenance records"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+[project.scripts]
+openbuilding = "openbuilding.__main__:main"
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+include = ["openbuilding*"]
+[tool.setuptools.package-data]
+openbuilding = ["index.html"]

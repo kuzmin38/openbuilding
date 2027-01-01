@@ -1,0 +1,10 @@
+{
+  "description": "Entirely fictional building and maintenance records for demonstration only",
+  "buildings": [
+    {"name":"Demo Building A / Учебный дом А", "location":"Fictional site A / Вымышленный участок А", "floors":3,"units":12,
+      "passport":{"heating":"Demo: two-pipe heating, basement manifold / Пример: двухтрубное отопление, коллектор в подвале","cold_water":"Demo: PPR DN25 / Пример: ППР DN25","hot_water":"Demo: circulation loop / Пример: циркуляционная линия"},
+      "risers":[{"label":"HWS-A1","system":"hot_water","units":[1,5,9],"state":"open","inspection":{"title":"Demo mixing investigation / Учебный обход: подмес","visits":[{"unit":1,"result":"checked","note":"No finding / Без замечаний"},{"unit":5,"result":"no_access","note":"Repeat visit / Повторный обход"},{"unit":9,"result":"finding","note":"Demo equipment observed / Условная находка оборудования"}]}},{"label":"CWS-A2","system":"cold_water","units":[2,6,10],"state":"closed"}],
+      "incidents":[{"title":"Demo leak report / Учебная заявка о протечке","detail":"Fictional report, no actual leak / Вымышленная заявка","status":"in_progress"}]},
+    {"name":"Demo Building B / Учебный дом Б","location":"Fictional site B / Вымышленный участок Б","floors":2,"units":4,"passport":{"sewage":"Demo: gravity drainage / Пример: самотечная канализация"},"risers":[{"label":"DRAIN-B1","system":"sewage","units":[1,3],"state":"unknown"}],"incidents":[]}
+  ]
+}
